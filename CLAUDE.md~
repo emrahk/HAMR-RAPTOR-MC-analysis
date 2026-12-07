@@ -2,6 +2,6 @@
 Data lives outside the repo: /Users/ekalemci/HAMR_RT/RT_DATA (never commit data; keep it in .gitignore).
 #HEASoft: run `heainit` (or source $HEADAS/headas-init.sh) before any ftools/XSPEC call. CALDB is set up.
 #Python env: [conda env name]. Plotting with matplotlib.
-Existing readers:  — reuse them, don't rewrite.
-Rules: new code goes in scripts/ with a short docstring; test on one file before batch runs;
-never overwrite raw data; write outputs to [output dir]; commit message states what was asked.
+Existing readers: in atakan_scripts — reuse them, don't rewrite.
+Rules: new code goes in emrah_scripts/ with a short docstring; test on one file before batch runs;
+never overwrite raw data; write outputs to /Users/ekalemci/HAMR_RT/Analysis/; commit message states what was asked.
