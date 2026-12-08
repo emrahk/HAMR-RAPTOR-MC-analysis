@@ -9,9 +9,10 @@ Contents:
 - Inside each run, raytrace/ holds:
   - spectrum_part_<dump number>: the spectrum. Format: binary;
   - record_part_<dump number>: information other than spectrum. Not present for every run; check before using.
-- Outputs (PHA files, fits, plots) go to HAMR_RT/Analysis/<dump number>/, never next to the raw files
+- Outputs (PHA files, fits, plots) go to HAMR_RT/Analysis/<dump number>/<MAD|SANE>/, never next to the raw files
 #HEASoft: run `heainit` (or source $HEADAS/headas-init.sh) before any ftools/XSPEC call. CALDB is set up.
 Python env: mcpython. Plotting with matplotlib.
-Existing readers: in atakan_scripts — reuse them, don't rewrite.
+Existing readers: in atakan_scripts — never modify or overwrite them;
+copying pieces of their code into our own scripts in emrah_scripts/ is fine.
 Rules: new code goes in emrah_scripts/ with a short docstring; test on one file before batch runs;
 never overwrite raw data; commit message states what was asked.
